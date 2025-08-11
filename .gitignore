@@ -1,0 +1,10 @@
+.idea/
+/vendor/
+.env
+.phpunit.cache/
+composer.lock
+*.pem
+
+
+
+
